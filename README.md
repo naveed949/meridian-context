@@ -6,11 +6,20 @@ Meridian Context is a retrieval stack—not a demo notebook—built for teams th
 
 ## What this is
 
-- Ingestion pipeline with structure-aware chunking and optional contextual enrichment  
+**Implemented today (Phase 1):**
+
+- Dense RAG baseline notebook (`notebooks/phase1_dense_rag_baseline.ipynb`) — embed, index, retrieve, answer  
+- A tiny corpus under `data/phase1/` to run the baseline end to end  
+- ANN theory docs to ground the retrieval choices  
+
+**Planned (roadmap):**
+
 - Hybrid retrieval (semantic + lexical) and a second-stage reranker  
-- Query API designed for **provenance** (sources you can show to users and auditors)  
+- Query API designed for **provenance** (citation-backed sources you can show to users and auditors)  
 - Eval harness (golden sets + automated metrics) so refactors don’t fly blind  
 - Docker-friendly layout for shipping, not just local tinkering  
+
+See the **[learning plan & roadmap](docs/learning-plan.md)** for the full phased picture.
 
 ## Documentation
 
@@ -24,37 +33,21 @@ Meridian Context is a retrieval stack—not a demo notebook—built for teams th
 
 ## Getting started (local)
 
-```bash
-cd ~/LEARNING/AI/meridian-context
-git init -b main
-git add README.md .gitignore LICENSE
-git commit -m "chore: initial project scaffold"
-```
-
-Publish the **public** repository and push:
+Clone the repo, create a Python 3.11+ virtual environment, install the Phase 1 dependencies, and open the baseline notebook:
 
 ```bash
-gh repo create meridian-context --public --source=. --remote=origin --push
+git clone https://github.com/naveed949/meridian-context.git
+cd meridian-context
+
+python3.11 -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+
+pip install -r requirements-phase1.txt
+
+jupyter lab notebooks/phase1_dense_rag_baseline.ipynb
 ```
 
-(`gh` creates `naveed949/meridian-context` when you’re logged in as `naveed949`.)
-
-### If you already created `production-rag-starter` on GitHub
-
-Rename the remote repo (run from any clone of that repo, or use `-R`):
-
-```bash
-gh repo rename meridian-context -R naveed949/production-rag-starter
-```
-
-Then point this folder at the new URL:
-
-```bash
-git remote set-url origin https://github.com/naveed949/meridian-context.git
-git push -u origin main
-```
-
-If you prefer a **new** repo instead, delete the old one on GitHub and use `gh repo create` as above.
+For the full walkthrough — environment setup, the corpus in `data/phase1/`, and running the dense baseline step by step — see **[docs/phase1-step0.md](docs/phase1-step0.md)**.
 
 ## Status
 

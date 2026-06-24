@@ -10,13 +10,13 @@ todos:
     status: completed
   - id: concept-ann-rag
     content: Add ANN concept note/diagram; write RAG vs full-doc comparison table on same questions
-    status: pending
+    status: completed
   - id: integrate-prompt
     content: Wire top-k chunks into prompt template; measure end-to-end latency
     status: completed
   - id: checkpoint-failures
     content: Document 5+ failure modes with examples and stage attribution; link notebook from docs/README
-    status: pending
+    status: completed
 isProject: false
 ---
 

@@ -15,7 +15,7 @@ A phased learn-and-build path from RAG fundamentals to a **production-grade, com
 **Reading list (not prerequisites):**
 
 - [Anthropic: Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval)
-- [Agentic RAG survey (arXiv)](https://arxiv.org/abs/2603.07379)
+- [Retrieval-Augmented Generation for Large Language Models: A Survey (arXiv 2312.10997)](https://arxiv.org/abs/2312.10997)
 - [RAGAS docs](https://docs.ragas.io/)
 - [DeepEval RAG tutorials](https://deepeval.com/tutorials/rag-qa-agent/improvement)
 
